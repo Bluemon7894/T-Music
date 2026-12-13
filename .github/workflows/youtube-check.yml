@@ -1,0 +1,35 @@
+name: YouTube check
+
+# Every hour: can the published YouTube engine (the engine branch) still find songs and get their audio, set
+# up the way remote-config.json says? When it can't, the run fails and GitHub emails the owner. YouTube asking
+# GitHub's machine to prove it isn't a bot says nothing about the app and only leaves a warning. It changes
+# nothing. GitHub pauses hourly workflows after 60 days without a commit to this repository.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: youtube-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: engine
+          path: engine
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check
+        run: |
+          file=$(node -e "console.log(JSON.parse(JSON.parse(require('fs').readFileSync('engine/manifest.json','utf8')).body).node.file)")
+          node .github/check.mjs "engine/$file"

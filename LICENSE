@@ -1,0 +1,13 @@
+Copyright (c) 2025-2026 Bluemon7894. All rights reserved.
+
+T-Music, its source code, design, name and logo are the property of the copyright holder. No permission
+is given to copy, modify, publish, distribute, sublicense or sell any part of it, or to use it to build
+another product, except as needed to install and use the official releases of T-Music for personal use.
+
+Third-party software included in T-Music remains under its own license, which applies to that software
+only: for example src/lib/vendor/SignalsmithStretch.mjs (MIT, notice kept at the top of that file) and the
+packages listed in package.json (each under the license in its own folder of node_modules).
+
+T-Music의 소스 코드, 디자인, 이름과 로고는 저작권자에게 있습니다. 공식 배포판을 개인적으로 설치해 쓰는
+경우를 빼고는, 어떤 부분도 허락 없이 복사, 수정, 공개, 배포, 판매하거나 다른 제품을 만드는 데 쓸 수 없습니다.
+포함된 다른 사람의 소프트웨어는 각자의 라이선스를 따릅니다.
