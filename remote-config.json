@@ -1,6 +1,5 @@
 {
-  "streamClients": ["VISIONOS", "IOS", "ANDROID_VR"],
-  "lastResortClients": ["TV", "TV_EMBEDDED", "WEB_EMBEDDED", "MWEB", "ANDROID", "YTMUSIC", "WEB"],
+  "streamClients": ["VISIONOS", "TV_SIMPLY"],
   "lyricsOff": [],
   "radioOff": [],
   "notice": null
